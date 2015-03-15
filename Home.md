@@ -5,7 +5,7 @@ The data-service supports the following get-calls:
 * `data-service.php` Output without the HTML-ELEMENT-Reviewed
 * `data-service.php?getReviewed` Full Output
 * `data-service.php?game=X` Filter for entries with game type X
-* `data-service.php?tag=X` Filter for entries with tag X (Notice: 'Short' will also find tags like 'Very Short')
+* `data-service.php?tag=X` Filter for entries with tag X, only one tag allowed! (Notice: 'Short' will also find tags like 'Very Short')
 
 Combinations are possible:
 
